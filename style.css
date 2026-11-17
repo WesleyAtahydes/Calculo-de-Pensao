@@ -52,20 +52,3 @@ button:hover {
   font-weight: bold;
   text-align: center;
 }
-
-.aviso {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: rgb(253, 2, 2);
-  font-size: 50px;
-  font-weight: 700;
-  text-shadow: 2px 1px 4px black;
-  min-height: 100vh;
-}
-
-.aviso-container {
-  background-color: rgba(65, 65, 65, 0.527);
-  padding: 10px;
-  border-radius: 20px;
-}
